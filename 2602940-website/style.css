@@ -1,0 +1,22 @@
+/* Lab 10: one style sheet for the whole website */
+* { box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; background-color: #f4f8ff; color: #222; max-width: 960px; margin: 0 auto; padding: 16px; line-height: 1.5; }
+h1, h2 { color: #1a3c6e; }
+h1 { border-bottom: 3px solid #1a3c6e; padding-bottom: 6px; }
+a { color: #1a5fb4; }
+a:hover { color: #c0392b; }
+nav ul { list-style-type: none; margin: 0; padding: 0; display: flex; background-color: #1a3c6e; border-radius: 6px; }
+nav a { display: block; padding: 10px 18px; color: white; text-decoration: none; }
+nav a:hover { color: white; background-color: #3565a8; }
+nav a.active { background-color: #e67e22; }
+.center { text-align: center; }
+.accent { color: crimson; }
+table { border-collapse: collapse; width: 100%; background-color: white; text-align: center; }
+th, td { border: 1px solid #999; padding: 6px; }
+thead th { background-color: #1a3c6e; color: white; }
+tbody tr:nth-child(even) { background-color: #e8f0fb; }
+tbody tr:hover { background-color: #ffe9a8; }
+.box { border: 1px solid gray; padding: 8px; margin: 6px 0; }
+fieldset { border: 2px solid #1a3c6e; border-radius: 8px; margin-bottom: 12px; }
+input, select, textarea { padding: 5px; }
+input:focus, select:focus, textarea:focus { outline: 2px solid #e67e22; background-color: #fffbe6; }

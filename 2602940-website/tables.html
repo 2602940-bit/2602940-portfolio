@@ -3,17 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <title>Timetable and Lists</title>
-  <style>
-    .box { border:1px solid gray; padding:8px; margin:6px 0; }
-    #main-title { color:#1a3c6e; }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <!-- Navigation menu -->
-  <nav><a href="index.html">Home</a> | <a href="tables.html">Timetable</a> | <a href="register.html">Register</a> | <a href="media.html">Media</a></nav>
-  <hr>
-  <h1 id="main-title">My <span style="color:crimson;">Weekly</span> Timetable</h1>
-  <table border="1" cellpadding="6" style="border-collapse:collapse; text-align:center;">
+  <nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a class="active" href="tables.html">Timetable</a></li>
+    <li><a href="register.html">Register</a></li>
+    <li><a href="media.html">Media</a></li>
+  </ul>
+  </nav>
+  <h1 id="main-title">My <span class="accent">Weekly</span> Timetable</h1>
+  <table>
     <caption>BSCS Semester 1, Section A (Evening)</caption>
     <thead><tr><th>Day</th><th>2:00-3:00</th><th>3:00-4:00</th><th>4:00-5:00</th><th>5:00-6:00</th><th>6:00-7:00</th><th>7:00-8:00</th><th>8:00-9:00</th></tr></thead>
     <tbody>
