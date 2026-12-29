@@ -1,0 +1,7 @@
+/* My own rules, loaded after Bootstrap */
+:root { --bs-body-bg: #f4f8ff; }
+.hero { background: linear-gradient(135deg, #1a3c6e, #6a1b9a); }
+h2 { color: #1a3c6e; margin-bottom: 1rem; }
+.card { transition: transform 0.2s; }
+.card:hover { transform: translateY(-5px); }
+.navbar-brand { font-weight: bold; letter-spacing: 1px; }

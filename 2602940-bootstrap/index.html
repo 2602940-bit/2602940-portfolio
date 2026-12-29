@@ -5,34 +5,75 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Game On Club</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="my.css" rel="stylesheet">
 </head>
 <body>
-<header class="bg-dark text-white text-center py-5 px-3">
-  <h1 class="display-4">Game On Club</h1>
-  <p class="lead">Sports on the ground, teamwork on the screen.</p>
-  <a href="#join" class="btn btn-warning btn-lg">Join us</a>
-  <a href="#schedule" class="btn btn-outline-light btn-lg">Schedule</a>
-</header>
-<main class="container">
-  <section class="row g-3 my-4">
-    <div class="col-12 col-md-4"><div class="card h-100"><img src="cricket.png" class="card-img-top" alt="Cricket"><div class="card-body"><h3 class="h5">Cricket</h3><p>Friendly matches and net practice.</p></div></div></div>
-    <div class="col-12 col-md-4"><div class="card h-100"><img src="football.png" class="card-img-top" alt="Football"><div class="card-body"><h3 class="h5">Football</h3><p>Small sided games for every level.</p></div></div></div>
-    <div class="col-12 col-md-4"><div class="card h-100"><img src="gaming.png" class="card-img-top" alt="Online Gaming"><div class="card-body"><h3 class="h5">Online Gaming</h3><p>COD and PUBG team nights.</p></div></div></div>
-  </section>
-  <section class="row g-4 align-items-center my-5">
-    <div class="col-md-6"><img src="gaming.png" class="img-fluid rounded shadow" alt="PC gaming"></div>
-    <div class="col-md-6"><h2>Play as a team</h2><p>Members practise communication and strategy in weekly matches.</p><a href="#join" class="btn btn-primary">Get started</a></div>
-  </section>
-  <section id="schedule" class="table-responsive">
-    <h2>Weekly schedule (sample)</h2>
-    <table class="table table-striped table-hover">
-      <thead class="table-dark"><tr><th>Day</th><th>Activity</th><th>Time</th></tr></thead>
-      <tbody><tr><td>Saturday</td><td>Cricket</td><td>10:00 AM</td></tr><tr><td>Saturday</td><td>Football</td><td>4:00 PM</td></tr><tr><td>Sunday</td><td>Online gaming</td><td>7:00 PM</td></tr></tbody>
-    </table>
-  </section>
-  <div id="join" class="alert alert-info">To join, email <a href="mailto:2602940@students.au.edu.pk">2602940@students.au.edu.pk</a></div>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#"><img src="profile.png" width="32" height="32" class="rounded-circle me-2" alt="Logo">Game On Club</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link active" href="#">Home</a></li><li class="nav-item"><a class="nav-link" href="#cards">Activities</a></li><li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li><li class="nav-item"><a class="nav-link" href="#join">Join</a></li>
+      <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">More</a>
+        <ul class="dropdown-menu"><li><a class="dropdown-item" href="#">Cricket</a></li><li><a class="dropdown-item" href="#">Football</a></li><li><hr class="dropdown-divider"></li><li><a class="dropdown-item" href="#">Gaming</a></li></ul></li>
+      <li class="nav-item"><a class="nav-link disabled" aria-disabled="true">Shop</a></li>
+    </ul></div>
+  </div>
+</nav>
+<header class="hero text-white text-center py-5 px-3"><h1 class="display-4">Game On Club</h1><p class="lead">Sports on the ground, teamwork on the screen.</p><a href="#join" class="btn btn-warning btn-lg" data-bs-toggle="tooltip" title="Fill in the form below">Join us</a></header>
+<main class="container py-4"><div id="slides" class="carousel slide" data-bs-ride="carousel"><div class="carousel-indicators"><button type="button" data-bs-target="#slides" data-bs-slide-to="0" aria-label="Slide 1" class="active"></button><button type="button" data-bs-target="#slides" data-bs-slide-to="1" aria-label="Slide 2"></button><button type="button" data-bs-target="#slides" data-bs-slide-to="2" aria-label="Slide 3"></button></div><div class="carousel-inner"><div class="carousel-item active"><img src="cricket.png" class="d-block w-100" alt="Cricket"><div class="carousel-caption"><h5>Cricket</h5><p>Net practice and friendly matches.</p></div></div><div class="carousel-item" data-bs-interval="2000"><img src="football.png" class="d-block w-100" alt="Football"><div class="carousel-caption"><h5>Football</h5><p>Small sided games for all levels.</p></div></div><div class="carousel-item"><img src="gaming.png" class="d-block w-100" alt="PC Games"><div class="carousel-caption"><h5>PC Games</h5><p>Weekly COD and PUBG nights.</p></div></div></div><button class="carousel-control-prev" type="button" data-bs-target="#slides" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button><button class="carousel-control-next" type="button" data-bs-target="#slides" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button></div>
+<section id="cards" class="my-5"><h2>Activities</h2><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+<div class="col"><div class="card h-100"><div class="card-header">Popular</div><img src="cricket.png" class="card-img-top" alt="Cricket"><div class="card-body"><h3 class="card-title h5">Cricket</h3><p class="card-text">Net practice and friendly matches.</p><a href="#join" class="btn btn-primary">Join</a></div></div></div>
+<div class="col"><div class="card h-100"><div class="card-header">Popular</div><img src="football.png" class="card-img-top" alt="Football"><div class="card-body"><h3 class="card-title h5">Football</h3><p class="card-text">Small sided games for all levels.</p><a href="#join" class="btn btn-primary">Join</a></div></div></div>
+<div class="col"><div class="card h-100"><img src="gaming.png" class="card-img-top" alt="PC Games"><div class="card-body"><h3 class="card-title h5">PC Games</h3><p class="card-text">Weekly COD and PUBG nights.</p><a href="#join" class="btn btn-primary">Join</a></div></div></div>
+</div></section>
+<section class="my-5"><h2>Weekly schedule (sample)</h2><div class="table-responsive"><table class="table table-striped"><thead><tr><th>Day</th><th>Activity</th><th>Time</th></tr></thead><tbody><tr><td>Saturday</td><td>Cricket</td><td>10:00 AM</td></tr><tr><td>Saturday</td><td>Football</td><td>4:00 PM</td></tr><tr><td>Sunday</td><td>Gaming</td><td>7:00 PM</td></tr></tbody></table></div></section>
+<section class="row g-4 align-items-center my-5">
+  <div class="col-md-6"><img src="gaming.png" class="img-fluid rounded shadow" alt="PC gaming"></div>
+  <div class="col-md-6"><h2>Play as a team</h2><p>Members practise communication and strategy in weekly matches.</p><a href="#join" class="btn btn-primary">Get started</a></div>
+</section>
+<div class="alert alert-info">To join, fill in the form below or email <a href="mailto:2602940@students.au.edu.pk">2602940@students.au.edu.pk</a></div>
+<section id="faq" class="my-5"><h2>FAQ</h2><div class="accordion" id="faqs"><div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q0">Who can join?</button></h2><div id="q0" class="accordion-collapse collapse" data-bs-parent="#faqs"><div class="accordion-body">Any student.</div></div></div><div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q1">Is there a fee?</button></h2><div id="q1" class="accordion-collapse collapse" data-bs-parent="#faqs"><div class="accordion-body">Membership is free.</div></div></div><div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">When do you meet?</button></h2><div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqs"><div class="accordion-body">On weekends.</div></div></div><div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3">Do I need experience?</button></h2><div id="q3" class="accordion-collapse collapse" data-bs-parent="#faqs"><div class="accordion-body">No, beginners are welcome.</div></div></div></div><button class="btn btn-primary my-3" data-bs-toggle="modal" data-bs-target="#login">Member login</button>
+<div class="modal fade" id="login" tabindex="-1" aria-label="Login"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header"><h5 class="modal-title">Login</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+  <div class="modal-body"><form><label class="form-label" for="le">Email</label><input type="email" class="form-control mb-3" id="le"><label class="form-label" for="lp">Password</label><input type="password" class="form-control mb-3" id="lp"><button type="button" class="btn btn-success" data-bs-dismiss="modal">Sign in</button></form></div>
+</div></div></div></section>
+<section id="join" class="card shadow p-4"><h2>Join the club</h2><form class="needs-validation row g-3" novalidate>
+<div class="col-md-6"><label class="form-label" for="name">Full name</label><input type="text" class="form-control" id="name" required ><div class="invalid-feedback">Please enter full name.</div></div>
+<div class="col-md-6"><label class="form-label" for="email">Email</label><input type="email" class="form-control" id="email" required ><div class="invalid-feedback">Please enter email.</div></div>
+<div class="col-md-6"><label class="form-label" for="pass">Password</label><input type="password" class="form-control" id="pass" required minlength="8"><div class="invalid-feedback">Use at least 8 characters.</div></div>
+<div class="col-md-6"><label class="form-label" for="age">Age</label><input type="number" class="form-control" id="age" required min="15" max="60"><div class="invalid-feedback">Please enter age.</div></div>
+<div class="col-md-6"><label class="form-label" for="dob">Date of birth</label><input type="date" class="form-control" id="dob" required ><div class="invalid-feedback">Please enter date of birth.</div></div>
+<div class="col-md-6"><label class="form-label" for="user">Username</label><div class="input-group has-validation"><span class="input-group-text">@</span><input type="text" class="form-control" id="user" required><div class="invalid-feedback">Please choose a username.</div></div></div>
+<div class="col-md-6"><label class="form-label" for="prog">Program</label><select class="form-select" id="prog" required><option value="">Choose...</option><option>BSCS</option><option>BSSE</option><option>BSAI</option></select><div class="invalid-feedback">Select a program.</div></div>
+<div class="col-md-6"><div class="form-floating mt-md-4"><input type="text" class="form-control" id="city" placeholder="City" required><label for="city">City</label><div class="invalid-feedback">Please enter your city.</div></div></div>
+<div class="col-12"><label class="form-label" for="about">About you</label><textarea class="form-control" id="about" rows="3"></textarea></div>
+<div class="col-md-6"><span class="d-block">Gender</span><div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="gender" id="Male" required><label class="form-check-label" for="Male">Male</label></div><div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="gender" id="Female" required><label class="form-check-label" for="Female">Female</label></div></div>
+<div class="col-md-6"><span class="d-block">Interests</span><div class="form-check form-check-inline"><input class="form-check-input" type="checkbox" id="i0"><label class="form-check-label" for="i0">Cricket</label></div><div class="form-check form-check-inline"><input class="form-check-input" type="checkbox" id="i1"><label class="form-check-label" for="i1">Football</label></div><div class="form-check form-check-inline"><input class="form-check-input" type="checkbox" id="i2"><label class="form-check-label" for="i2">Gaming</label></div></div>
+<div class="col-md-6"><div class="form-check form-switch"><input class="form-check-input" type="checkbox" role="switch" id="news"><label class="form-check-label" for="news">Send me updates</label></div></div>
+<div class="col-md-6"><label class="form-label" for="skill">Skill level</label><input type="range" class="form-range" id="skill"></div>
+<div class="col-12"><label class="form-label" for="file">Upload photo</label><input type="file" class="form-control" id="file"></div>
+<div class="col-12"><button type="submit" class="btn btn-success">Submit</button> <button type="reset" class="btn btn-secondary">Reset</button></div>
+<div class="col-12"><div class="alert alert-success d-none" id="ok">Form is valid and submitted.</div></div>
+</form></section>
 </main>
 <footer class="bg-dark text-white text-center py-3">&copy; 2026 Ahmad Mansoor, 2602940</footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.querySelectorAll(".needs-validation").forEach(function (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const valid = form.checkValidity();
+      form.classList.add("was-validated");
+      document.getElementById("ok").classList.toggle("d-none", !valid);
+    });
+    form.addEventListener("reset", function () {
+      form.classList.remove("was-validated");
+      document.getElementById("ok").classList.add("d-none");
+    });
+  });
+</script>
+<script>
+  document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(el => new bootstrap.Tooltip(el));
+</script>
 </body>
 </html>
