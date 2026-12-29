@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Graphics and Media</title>
+</head>
+<body>
+  <!-- Navigation menu -->
+  <nav><a href="index.html">Home</a> | <a href="tables.html">Timetable</a> | <a href="register.html">Register</a> | <a href="media.html">Media</a></nav>
+  <hr>
+  <h1>Graphics and Media</h1>
+  <h2>Canvas house</h2>
+  <canvas id="c" width="300" height="220"></canvas>
+  <script>
+    const x = document.getElementById("c").getContext("2d");
+    x.fillStyle = "tan"; x.fillRect(80, 100, 140, 90);
+    x.beginPath(); x.moveTo(70, 100); x.lineTo(150, 40); x.lineTo(230, 100); x.stroke();
+    x.beginPath(); x.arc(260, 40, 22, 0, 2 * Math.PI); x.fillStyle = "orange"; x.fill();
+    x.fillStyle = "black"; x.font = "16px Arial"; x.fillText("My House", 115, 212);
+  </script>
+  <h2>SVG house</h2>
+  <svg width="300" height="220">
+    <rect x="80" y="100" width="140" height="90" fill="tan"/>
+    <polygon points="70,100 150,40 230,100" fill="brown"/>
+    <circle cx="260" cy="40" r="22" fill="orange"/>
+    <line x1="0" y1="190" x2="300" y2="190" stroke="green" stroke-width="4"/>
+    <text x="115" y="212">My House</text>
+  </svg>
+  <h2>Video</h2>
+  <video width="320" controls poster="poster.jpg"><source src="video.mp4" type="video/mp4"></video>
+  <h2>Audio</h2>
+  <audio controls><source src="audio.mp3" type="audio/mpeg"></audio>
+  <h2>My home page in a frame</h2>
+  <iframe src="index.html" width="500" height="300" title="My home page"></iframe>
+  <!-- Footer -->
+  <p>&copy; 2026 Ahmad Mansoor &middot; 2602940</p>
+</body>
+</html>

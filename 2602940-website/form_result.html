@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Result</title>
+</head>
+<body>
+  <!-- Navigation menu -->
+  <nav><a href="index.html">Home</a> | <a href="tables.html">Timetable</a> | <a href="register.html">Register</a> | <a href="media.html">Media</a></nav>
+  <hr>
+  <h1>Data received</h1>
+  <ul id="out"></ul>
+  <script>
+    for (const [name, value] of new URLSearchParams(location.search)) {
+      const li = document.createElement("li");
+      li.textContent = name + " = " + value;
+      document.getElementById("out").appendChild(li);
+    }
+  </script>
+  <!-- Footer -->
+  <p>&copy; 2026 Ahmad Mansoor &middot; 2602940</p>
+</body>
+</html>
